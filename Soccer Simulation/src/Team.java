@@ -10,7 +10,7 @@ private Tactic tactic;
 public int playerCount; // capped at 11 to not work with substitutions just yet
 public ArrayList<Player> teamPlayers; 
 public boolean inPossesion;
-public Team(String name, int fS, boolean home, int m, Tactic t, ArrayList<Player> tP,boolean inP){
+public Team(String name, int fS, boolean home, int m, Tactic t, ArrayList<Player> tP){
 	
 	setTeamName(name);
 	setFanbaseStrength(fS);
@@ -19,7 +19,7 @@ public Team(String name, int fS, boolean home, int m, Tactic t, ArrayList<Player
 	setTactic(t);
 	playerCount = 11;
 	teamPlayers = tP;
-	inPossesion = inP;
+	inPossesion = false;
 }
 public String getTeamName() {
 	return teamName;
