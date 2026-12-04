@@ -1,4 +1,5 @@
-##Soccer Simulator
+Soccer Simulator
+
 A headless soccer match simulation engine written in Java. The project aims to simulate realistic soccer matches through player attributes, tactical instructions, spatial positioning, and individual decision-making rather than relying on predetermined scorelines.
 
 The focus is on the logic behind a match: how players move, react to their surroundings, interact with the ball, and make decisions that influence the final result.
