@@ -5,23 +5,16 @@ Phase 1: Match initialization
 Goal: Run Game.java and initialize a valid kickoff state from the four input files before implementing advanced player behavior.
 Current issues
 These issues were identified through source-code review and have not yet been verified by running tests.
-- [ ] Game.java: Initialize both teams before accessing their possession state.
-- [ ] Game.java: Fix the coin-flip expression, which currently always returns 1.
-- [ ] Game.java: Complete roster and tactic input parsing. The current Scanner reads a string rather than opening the roster file.
-- [ ] Game.java: Remove redundant player placement calls; the SoccerField constructor already places both teams.
-- [ ] Player.java: Assign the player's name in the constructor.
-- [ ] Roster files: Update both files to include nine ratings instead of seven, adding vision and intelligence.
-- [ ] SoccerField.java: Review spaceIsFilled() so kickoff placement checks already positioned players rather than unplaced players at default coordinates.
-- [ ] Tactic.java: Prevent midfielder counts from accumulating when formations are parsed repeatedly.
+N/A
 Development roadmap
 Phase 1: Match initialization
 Successfully initialize a complete match.
-- [ ] Finish reading roster input files
-- [ ] Finish reading tactical input files
-- [ ] Initialize both teams
-- [ ] Determine kickoff possession
-- [ ] Validate initial player positioning
-- [ ] Assign initial ball possession
+- [X] Finish reading roster input files
+- [X] Finish reading tactical input files
+- [X] Initialize both teams
+- [X] Determine kickoff possession
+- [X] Validate initial player positioning
+- [X] Assign initial ball possession
 Phase 2: Core simulation loop
 Make simulated time advance correctly.
 - [ ] Implement the 0.25-second slice loop
