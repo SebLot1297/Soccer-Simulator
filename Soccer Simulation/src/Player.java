@@ -10,29 +10,22 @@ public class Player {
 	 * all between 1-99
 	 */
 	
-	private boolean isHome; //true == home, false == away 
+	 
 	private String position; // ex: "lb" "rcb" "st",  etc include left and right ex: rcb = right center back
  	private double xCord;
 	private double yCord;
 
 	public int facingDirectionX;
 	public int facingDirectionY;
-	public Player(String n,int mS, int fL, int[] r, String pos, boolean team) {
-		isHome = team;
+	public Player(String n,int mS, int fL, int[] r, String pos) {
+		setName(n);
 		setMentalStength(mS);
 		setFitnessLevel(fL);
 		setRatings(r);
 		setPosition(pos);
 		
 	}
-	public void setIsHome(boolean t){
-		isHome = t;
-	}
 	
-	public boolean getIsHome(){
-		return isHome;
-	}
-
 	public void setName(String n){
 		name = n;
 	}
@@ -92,9 +85,13 @@ public class Player {
 		this.position = position;
 	}
 	
+	@Override
 	public String toString(){
-		return "";
-	}
+    	return name + ": " + mentalStrength + ", " + fitnessLevel
+        + ", " + java.util.Arrays.toString(ratings)
+        + ", " + position + ", (" + xCord + ", " + yCord + ")";
+}
+	
 	
 
 }

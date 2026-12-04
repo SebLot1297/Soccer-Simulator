@@ -7,18 +7,15 @@ private int fanbaseStrength; // out of 10
 private boolean homefield;
 private int morale; //out of 10
 private Tactic tactic;
-public int playerCount; // capped at 11 to not work with substitutions just yet
-public ArrayList<Player> teamPlayers; 
+ // capped at 11 to not work with substitutions just yet
+public ArrayList<Player> teamPlayers = new ArrayList<>();
 public boolean inPossesion;
-public Team(String name, int fS, boolean home, int m, Tactic t, ArrayList<Player> tP){
+public Team(String name, int fS,  int m){
 	
 	setTeamName(name);
 	setFanbaseStrength(fS);
-	setHomefield(home);
 	setMorale(m);
-	setTactic(t);
-	playerCount = 11;
-	teamPlayers = tP;
+	
 	inPossesion = false;
 }
 public String getTeamName() {
@@ -50,6 +47,11 @@ public Tactic getTactic() {
 }
 public void setTactic(Tactic tactic) {
 	this.tactic = tactic;
+}
+@Override 
+public String toString(){
+	return teamName + ": "+ fanbaseStrength+", " +morale+ ", "+ getTactic().getFormation()+ " "
+		+getTactic().getStyleOfPlay()+ " " + getTactic().getPress();
 }
 
 

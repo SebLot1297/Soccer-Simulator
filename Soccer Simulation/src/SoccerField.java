@@ -193,7 +193,7 @@ public double findClosestYFromHalfCircle(double x, double y){
 
 public boolean spaceIsFilled(int index,double x, double y, Team team){
  
-	for(int i = index; i<team.teamPlayers.size();i++){
+	for(int i = 0;i<index;i++){
 		if(team.teamPlayers.get(i).getxCord() == x && team.teamPlayers.get(i).getyCord() == y)
 			return true;
 	}
